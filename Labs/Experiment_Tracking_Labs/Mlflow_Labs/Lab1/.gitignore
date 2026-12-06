@@ -1,0 +1,6 @@
+# MLflow local tracking store and artifacts (regenerate with `python train.py`)
+mlflow.db
+mlruns/
+mlartifacts/
+.venv/
+__pycache__/
